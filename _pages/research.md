@@ -7,6 +7,19 @@ author_profile: true
 ## Job Market Paper
 
 **Parental Leave and Gender Gaps in the Labor Market** (with [Jin-Tan Liu](https://homepage.ntu.edu.tw/~liujt/))
+{: style="margin-bottom: 0.2em"}
+
+[[Draft](/files/Wang_JMP.pdf)]
+{: style="margin-bottom: 0.2em"}
+
+<details style="margin-bottom: 1.5em">
+<summary>Abstract</summary>
+<div markdown="1">
+
+Parental leave mandates protect workers' jobs but impose costs on the firms that must grant leave. We study Taiwan's 2009 parental leave reform. Before the reform, only firms with 30 or more employees had to grant job-protected leave. The reform extended job protection to all firms and introduced paid leave financed by employment insurance for workers at firms of every size. Using population-wide employer--employee records, we compare newly covered small firms with always-covered large firms. Relative to large firms, small firms reduced the share of women of childbearing age among their new hires, while the share of men of the same age fell much less. These women became less likely to move between small firms, with no clear change in their wage growth relative to men, and mothers at small firms became less likely to be employed in the first years after birth, while fathers' employment did not fall. In a Burdett--Mortensen search model in which gender equal-pay rules prevent firms from paying women of childbearing age less than other workers, a cost of covering an absence that falls with the number of coworkers explains the response to the reform, and the required cost may be as small as the direct cost of an absence. A much larger cost would be needed to explain why these women find jobs more slowly than other workers at firms of all sizes, suggesting that this broader gap also reflects labor supply and other costs that employers attach to hiring them.
+
+</div>
+</details>
 
 ## Working Papers
 
